@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+/runs/cache/
+/runs/controls/
+/runs/mutants/
+/runs/*/build/
+/runs/*/gen*/prompt.md
+/out/*.so
+**/refs/target/

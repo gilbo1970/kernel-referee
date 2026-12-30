@@ -1,0 +1,13 @@
+[package]
+name = "refs"
+version = "0.1.0"
+edition = "2021"
+[lib]
+crate-type = ["cdylib"]
+[dependencies]
+simdutf8 = "=0.1.5"
+simdutf = "=0.7.0"      # used only for its bundled copy of the C++ library, simdutf 7.7.1
+[features]
+simd8 = []
+[profile.release]
+panic = "abort"

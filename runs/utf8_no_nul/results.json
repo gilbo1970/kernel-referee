@@ -1,0 +1,433 @@
+[
+ {
+  "generation": 1,
+  "candidates": [
+   {
+    "name": "glib_validate",
+    "status": "verified",
+    "triage_secs": 0.4,
+    "stage": "done",
+    "proof": "every length, 68 paths, 324 steps, 186.2s",
+    "secs": 193.2
+   },
+   {
+    "name": "postgresql_verifystr",
+    "status": "verified",
+    "triage_secs": 0.51,
+    "stage": "done",
+    "proof": "every length, 50 paths, 195 steps, 111.63s",
+    "secs": 121.3
+   }
+  ],
+  "ticks_median_q1_q3": {
+   "clang -O3": {
+    "ascii": [
+     0.1136,
+     0.1097,
+     0.1178
+    ],
+    "mixed": [
+     1.8593,
+     1.7775,
+     1.9352
+    ],
+    "late error": [
+     1.8849,
+     1.8378,
+     2.0002
+    ],
+    "hebrew+greek": [
+     3.4446,
+     3.3496,
+     3.5475
+    ],
+    "emoji": [
+     1.1962,
+     1.1595,
+     1.1985
+    ],
+    "long ascii runs": [
+     0.4525,
+     0.4139,
+     0.5283
+    ],
+    "ascii 512 B": [
+     0.17,
+     0.1609,
+     0.1895
+    ],
+    "mixed 512 B": [
+     1.9636,
+     1.8906,
+     2.0468
+    ],
+    "(8-64 B strings)": [
+     2.3007,
+     2.1989,
+     2.4169
+    ],
+    "(cjk)": [
+     1.4794,
+     1.4343,
+     1.4826
+    ],
+    "(cyrillic)": [
+     3.71,
+     3.6154,
+     3.8421
+    ],
+    "[json 1 KB]": [
+     3.4866,
+     3.3651,
+     3.6158
+    ],
+    "[ascii 1.5 KB]": [
+     0.1261,
+     0.1234,
+     0.132
+    ],
+    "[mixed 16 KB]": [
+     1.89,
+     1.7873,
+     1.9716
+    ],
+    "(hebrew 512 B)": [
+     3.5712,
+     3.4108,
+     3.6388
+    ],
+    "[arabic]": [
+     3.7812,
+     3.7214,
+     3.9059
+    ],
+    "[thai 2 KB]": [
+     1.638,
+     1.5878,
+     1.6753
+    ],
+    "[code, hebrew comments]": [
+     1.0703,
+     1.0374,
+     1.1055
+    ],
+    "[greek 700 B]": [
+     3.4668,
+     3.3591,
+     3.5562
+    ]
+   },
+   "glib_validate": {
+    "ascii": [
+     0.1018,
+     0.0983,
+     0.1049
+    ],
+    "mixed": [
+     1.9609,
+     1.8964,
+     2.0277
+    ],
+    "late error": [
+     1.9997,
+     1.934,
+     2.1074
+    ],
+    "hebrew+greek": [
+     3.4003,
+     3.3195,
+     3.497
+    ],
+    "emoji": [
+     1.1154,
+     1.082,
+     1.118
+    ],
+    "long ascii runs": [
+     0.463,
+     0.424,
+     0.5435
+    ],
+    "ascii 512 B": [
+     0.1555,
+     0.1514,
+     0.1595
+    ],
+    "mixed 512 B": [
+     2.1053,
+     2.0065,
+     2.2225
+    ],
+    "(8-64 B strings)": [
+     2.8944,
+     2.7604,
+     3.0001
+    ],
+    "(cjk)": [
+     1.0317,
+     1.0005,
+     1.0668
+    ],
+    "(cyrillic)": [
+     3.719,
+     3.5919,
+     3.8558
+    ],
+    "[json 1 KB]": [
+     4.1312,
+     4.0181,
+     4.3248
+    ],
+    "[ascii 1.5 KB]": [
+     0.126,
+     0.1201,
+     0.1308
+    ],
+    "[mixed 16 KB]": [
+     1.9444,
+     1.861,
+     2.0648
+    ],
+    "(hebrew 512 B)": [
+     3.4989,
+     3.3962,
+     3.6777
+    ],
+    "[arabic]": [
+     3.8609,
+     3.7258,
+     3.9941
+    ],
+    "[thai 2 KB]": [
+     1.1549,
+     1.1263,
+     1.1791
+    ],
+    "[code, hebrew comments]": [
+     1.1015,
+     1.0701,
+     1.1522
+    ],
+    "[greek 700 B]": [
+     3.4364,
+     3.3302,
+     3.5804
+    ]
+   },
+   "postgresql_verifystr": {
+    "ascii": [
+     0.0727,
+     0.0714,
+     0.0744
+    ],
+    "mixed": [
+     0.8482,
+     0.8207,
+     0.8759
+    ],
+    "late error": [
+     4.3771,
+     4.1826,
+     4.6868
+    ],
+    "hebrew+greek": [
+     1.4125,
+     1.3881,
+     1.4562
+    ],
+    "emoji": [
+     0.9421,
+     0.9164,
+     0.9479
+    ],
+    "long ascii runs": [
+     0.2303,
+     0.2059,
+     0.2556
+    ],
+    "ascii 512 B": [
+     0.1187,
+     0.1151,
+     0.1247
+    ],
+    "mixed 512 B": [
+     0.8878,
+     0.8549,
+     0.908
+    ],
+    "(8-64 B strings)": [
+     2.5267,
+     2.4156,
+     2.6536
+    ],
+    "(cjk)": [
+     0.9225,
+     0.8954,
+     0.928
+    ],
+    "(cyrillic)": [
+     1.406,
+     1.3754,
+     1.4492
+    ],
+    "[json 1 KB]": [
+     1.1862,
+     1.1603,
+     1.2114
+    ],
+    "[ascii 1.5 KB]": [
+     0.0828,
+     0.0802,
+     0.085
+    ],
+    "[mixed 16 KB]": [
+     0.8414,
+     0.8088,
+     0.8863
+    ],
+    "(hebrew 512 B)": [
+     1.3928,
+     1.3602,
+     1.42
+    ],
+    "[arabic]": [
+     1.4037,
+     1.3716,
+     1.4329
+    ],
+    "[thai 2 KB]": [
+     1.1066,
+     1.0792,
+     1.1297
+    ],
+    "[code, hebrew comments]": [
+     0.4944,
+     0.4662,
+     0.5096
+    ],
+    "[greek 700 B]": [
+     1.5716,
+     1.5231,
+     1.6049
+    ]
+   }
+  },
+  "scores": {
+   "clang -O3": 1.0,
+   "glib_validate": 0.99,
+   "postgresql_verifystr": 0.658
+  },
+  "best": "postgresql_verifystr",
+  "best_source": "runs/utf8_no_nul/gen1/postgresql_verifystr.c",
+  "attention": {
+   "focus": "late error",
+   "held": 0,
+   "gaps": [
+    {
+     "workload": "late error",
+     "best": 4.3771,
+     "fastest_other": "clang -O3",
+     "other": 1.8849,
+     "gap": 2.322,
+     "residual": 1.322,
+     "coherence": 1.0,
+     "salience": 1.3222
+    },
+    {
+     "workload": "emoji",
+     "best": 0.9421,
+     "fastest_other": "glib_validate",
+     "other": 1.1154,
+     "gap": 0.845,
+     "residual": 0.0,
+     "coherence": 0.0,
+     "salience": 0.0
+    },
+    {
+     "workload": "ascii 512 B",
+     "best": 0.1187,
+     "fastest_other": "glib_validate",
+     "other": 0.1555,
+     "gap": 0.763,
+     "residual": 0.0,
+     "coherence": 0.0,
+     "salience": 0.0
+    },
+    {
+     "workload": "ascii",
+     "best": 0.0727,
+     "fastest_other": "glib_validate",
+     "other": 0.1018,
+     "gap": 0.714,
+     "residual": 0.0,
+     "coherence": 0.0,
+     "salience": 0.0
+    },
+    {
+     "workload": "long ascii runs",
+     "best": 0.2303,
+     "fastest_other": "clang -O3",
+     "other": 0.4525,
+     "gap": 0.509,
+     "residual": 0.0,
+     "coherence": 0.0,
+     "salience": 0.0
+    },
+    {
+     "workload": "mixed",
+     "best": 0.8482,
+     "fastest_other": "clang -O3",
+     "other": 1.8593,
+     "gap": 0.456,
+     "residual": 0.0,
+     "coherence": 0.0,
+     "salience": 0.0
+    },
+    {
+     "workload": "mixed 512 B",
+     "best": 0.8878,
+     "fastest_other": "clang -O3",
+     "other": 1.9636,
+     "gap": 0.452,
+     "residual": 0.0,
+     "coherence": 0.0,
+     "salience": 0.0
+    },
+    {
+     "workload": "hebrew+greek",
+     "best": 1.4125,
+     "fastest_other": "glib_validate",
+     "other": 3.4003,
+     "gap": 0.415,
+     "residual": 0.0,
+     "coherence": 0.0,
+     "salience": 0.0
+    }
+   ],
+   "trace": {
+    "late error": 1.3222,
+    "emoji": 0.0,
+    "ascii 512 B": 0.0,
+    "ascii": 0.0,
+    "long ascii runs": 0.0,
+    "mixed": 0.0,
+    "mixed 512 B": 0.0,
+    "hebrew+greek": 0.0
+   },
+   "plain_choice": "late error",
+   "pareto_front": [
+    "glib_validate",
+    "postgresql_verifystr"
+   ]
+  },
+  "gain_pct": null,
+  "minutes": 5.37,
+  "spent": {
+   "minutes": 5.5,
+   "proof_minutes": 5.0,
+   "planner_calls": 0,
+   "money_usd": 0
+  },
+  "decision": null
+ }
+]

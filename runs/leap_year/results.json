@@ -1,0 +1,91 @@
+[
+ {
+  "generation": 1,
+  "candidates": [
+   {
+    "name": "parallel",
+    "status": "verified",
+    "triage_secs": 0.12,
+    "stage": "done",
+    "proof": "1 cases, 1 paths",
+    "secs": 4.5
+   },
+   {
+    "name": "textbook",
+    "status": "verified",
+    "triage_secs": 0.13,
+    "stage": "done",
+    "proof": "1 cases, 4 paths",
+    "arm64": {
+     "status": "verified",
+     "stage": "done",
+     "reason": "1 cases, 3 paths",
+     "ran": "qemu"
+    },
+    "secs": 49.4
+   }
+  ],
+  "ticks_median_q1_q3": {
+   "clang -O3": {
+    "random year": [
+     15.7632,
+     15.0591,
+     16.5347
+    ]
+   },
+   "parallel": {
+    "random year": [
+     4.9111,
+     4.771,
+     5.0952
+    ]
+   },
+   "textbook": {
+    "random year": [
+     17.2158,
+     16.5889,
+     18.0278
+    ]
+   }
+  },
+  "scores": {
+   "clang -O3": 1.0,
+   "parallel": 0.312,
+   "textbook": 1.092
+  },
+  "best": "parallel",
+  "best_source": "runs/leap_year/gen1/parallel.s",
+  "attention": {
+   "focus": null,
+   "held": 1,
+   "gaps": [
+    {
+     "workload": "random year",
+     "best": 4.9111,
+     "fastest_other": "clang -O3",
+     "other": 15.7632,
+     "gap": 0.312,
+     "residual": 0.0,
+     "coherence": 0.0,
+     "salience": 0.0
+    }
+   ],
+   "trace": {
+    "random year": 0.0
+   },
+   "plain_choice": "random year",
+   "pareto_front": [
+    "parallel"
+   ]
+  },
+  "gain_pct": null,
+  "minutes": 0.91,
+  "spent": {
+   "minutes": 1.0,
+   "proof_minutes": 0.1,
+   "planner_calls": 0,
+   "money_usd": 0
+  },
+  "decision": null
+ }
+]

@@ -1,0 +1,192 @@
+[
+ {
+  "generation": 1,
+  "candidates": [
+   {
+    "name": "avx2",
+    "status": "verified",
+    "triage_secs": 0.14,
+    "stage": "done",
+    "proof": "193 cases, 1298 paths",
+    "secs": 38.3
+   },
+   {
+    "name": "scalar",
+    "status": "verified",
+    "triage_secs": 0.15,
+    "stage": "done",
+    "proof": "193 cases, 18193 paths",
+    "arm64": {
+     "status": "verified",
+     "stage": "done",
+     "reason": "193 cases, 18193 paths",
+     "ran": "qemu"
+    },
+    "secs": 219.8
+   }
+  ],
+  "ticks_median_q1_q3": {
+   "clang -O3": {
+    "0-32 B": [
+     39.9062,
+     39.5742,
+     40.2051
+    ],
+    "256 B": [
+     205.3477,
+     204.5156,
+     211.1055
+    ],
+    "4 KB": [
+     2899.4375,
+     2893.6562,
+     2901.0625
+    ],
+    "64 KB": [
+     45970.0,
+     45910.3333,
+     48429.6667
+    ]
+   },
+   "avx2": {
+    "0-32 B": [
+     40.3223,
+     39.6367,
+     40.9023
+    ],
+    "256 B": [
+     10.6719,
+     10.5195,
+     10.8047
+    ],
+    "4 KB": [
+     164.6562,
+     162.0938,
+     173.0625
+    ],
+    "64 KB": [
+     2481.0,
+     2472.6667,
+     2495.3333
+    ]
+   },
+   "scalar": {
+    "0-32 B": [
+     40.0391,
+     39.5156,
+     40.8105
+    ],
+    "256 B": [
+     205.3984,
+     204.5273,
+     211.4336
+    ],
+    "4 KB": [
+     2900.2812,
+     2893.5938,
+     2929.0312
+    ],
+    "64 KB": [
+     45983.0,
+     45912.0,
+     48620.0
+    ]
+   },
+   "glibc memchr": {
+    "0-32 B": [
+     7.6836,
+     7.5293,
+     7.8633
+    ],
+    "256 B": [
+     13.4961,
+     13.3047,
+     13.8828
+    ],
+    "4 KB": [
+     83.125,
+     77.8125,
+     85.1562
+    ],
+    "64 KB": [
+     1405.3333,
+     1401.6667,
+     1410.6667
+    ]
+   }
+  },
+  "scores": {
+   "clang -O3": 1.0,
+   "avx2": 0.113,
+   "scalar": 1.001,
+   "glibc memchr": 0.058
+  },
+  "best": "avx2",
+  "best_source": "runs/find_byte/gen1/avx2.s",
+  "attention": {
+   "focus": "0-32 B",
+   "held": 0,
+   "gaps": [
+    {
+     "workload": "0-32 B",
+     "best": 40.3223,
+     "fastest_other": "glibc memchr",
+     "other": 7.6836,
+     "gap": 5.248,
+     "residual": 4.248,
+     "coherence": 1.0,
+     "salience": 4.2478
+    },
+    {
+     "workload": "4 KB",
+     "best": 164.6562,
+     "fastest_other": "glibc memchr",
+     "other": 83.125,
+     "gap": 1.981,
+     "residual": 0.981,
+     "coherence": 1.0,
+     "salience": 0.9808
+    },
+    {
+     "workload": "64 KB",
+     "best": 2481.0,
+     "fastest_other": "glibc memchr",
+     "other": 1405.3333,
+     "gap": 1.765,
+     "residual": 0.765,
+     "coherence": 1.0,
+     "salience": 0.7654
+    },
+    {
+     "workload": "256 B",
+     "best": 10.6719,
+     "fastest_other": "glibc memchr",
+     "other": 13.4961,
+     "gap": 0.791,
+     "residual": 0.0,
+     "coherence": 0.0,
+     "salience": 0.0
+    }
+   ],
+   "trace": {
+    "0-32 B": 4.2478,
+    "4 KB": 0.9808,
+    "64 KB": 0.7654,
+    "256 B": 0.0
+   },
+   "plain_choice": "0-32 B",
+   "pareto_front": [
+    "avx2"
+   ]
+  },
+  "gain_pct": null,
+  "minutes": 4.32,
+  "spent": {
+   "minutes": 4.4,
+   "proof_minutes": 4.2,
+   "planner_calls": 0,
+   "money_usd": 0
+  },
+  "decision": null
+ }
+]

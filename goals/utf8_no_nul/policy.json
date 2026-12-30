@@ -1,0 +1,16 @@
+{
+ "answers": [
+  {
+   "date": "2026-12-30",
+   "current": "glib_validate",
+   "candidate": "postgresql_verifystr",
+   "accepted": true,
+   "gain_pct": 39.2,
+   "losses": {
+    "late error": 114.4
+   },
+   "why": "Only for the clang profile, which is what the tool builds with and where this function is proven. Built by gcc it is unproven, so if gcc is needed, go back to glib_validate, which is proven there too.",
+   "profile": "clang -O3 x86-64-v3"
+  }
+ ]
+}
